@@ -1,11 +1,10 @@
 See list of deployed setups at our [[Community]] page and add your own.
 
-Build your own Tangible Landscape system:
+Setting up the Tangible Landscape system & equipment:
 * [[Parts]]
 * [[Setup]]
 * [Software installation instructions](https://github.com/tangible-landscape/grass-tangible-landscape/blob/master/README.md) (in the README file)
 * [[Calibration]]
-
 
 User guide:
 * [[Using the system]]
