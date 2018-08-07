@@ -9,6 +9,14 @@ We will also review several tips and tricks for parallelization.
 
 Tangible Landscape is an example of how the GRASS GIS Python API can be used to build new, cutting edge tools and advanced applications. Tangible Landscape is a collaborative 3D sketching tool which couples a 3D scanner, a projector and a physical 3D model with GRASS GIS. The workshop will be a truly hands-on experience – you will play with Tangible Landscape, using your hands to shape a sand model and drive geospatial processes.
 
+# Using GRASS GIS
+## Software: [GRASS GIS](https://grass.osgeo.org)
+## Data: Download the [complete North Carolina sample dataset](https://grass.osgeo.org/sampledata/north_carolina/nc_spm_08_grass7.zip)
+
+## GRASS GIS introduction
+You need to create a GRASS database we will use for the tutorial. Please download the [sample dataset](https://grass.osgeo.org/sampledata/north_carolina/nc_spm_08_grass7.zip) for the workshop, noting where the files are located on your local directory. 
+
+Now, create a directory named _grassdata_ (the GRASS database) in your home folder (or Documents), unzip the downloaded data into this directory. You should now have a Location _nc_spm_08_grass7_ in _grassdata_. Start GRASS GIS in Mapset _user1_.
 
 
 Setting up the Tangible Landscape system & equipment:
